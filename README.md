@@ -73,6 +73,7 @@ Destino    Distancia  Caminho
 4          10         0 -> 2 -> 1 -> 3 -> 4
 
 Repare que para chegar na casa 1 compensa passar pela casa 2 primeiro (2 + 1 = 3 minutos) em vez de ir direto (4 minutos). Se algum vértice não puder ser alcançado a partir da origem, ele aparece com distância `-` e `sem caminho`.
+```
 
 ## Complexidade
 
